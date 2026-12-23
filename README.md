@@ -1,4 +1,4 @@
-　　 　　 　　 　　 　　 　　 　 　 　　 　[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=314ylrne5cbgkgf6jd4i5cyfx4ty&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+　　 　　 　　 　　 　　 　　 　 　 　　 　[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=314ylrne5cbgkgf6jd4i5cyfx4ty&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=314ylrne5cbgkgf6jd4i5cyfx4ty&redirect=true)
                           
 　 　　　 　 　　　 　　　　 　　　 　　　 　　 　　　　![beatlemaniacs](https://komarev.com/ghpvc/?username=beatlescirclejerk&color=grey&abbreviated=true&label=beatlemaniacs+.)
 
